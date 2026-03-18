@@ -24,7 +24,7 @@ Random dice rolling and randomization functionality tested and working for games
 ### Bootcamp Agent
 Secure filesystem access verified for reading, writing, and managing project files.
 
-![Bootcamp Agent](./screenshots/bootcamp_agent_server.png) 
+![Bootcamp Agent](./screenshots/bootcamp_server.png) 
 
 
 ### Version Control Workflow
