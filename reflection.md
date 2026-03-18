@@ -1,0 +1,11 @@
+One of the most interesting parts was using Claude Desktop and connecting it to different MCP servers. It felt like putting pieces together. Each server had its own purpose. Rolldice is used for random tasks, Bootcamp AI Agent handles file operations, Calendar Booking manages time, and GitHub is used for working with repositories. Through this, I learned that MCP servers allow AI to do more than just chat. They enable AI to interact with real tools and systems, making it more useful in actual development work.
+
+I also faced several challenges during the setup process. There were times when MCP servers would not connect properly, and I had to check configuration files, fix errors, and restart services. These experiences taught me the importance of patience and careful problem-solving. I realized that even small mistakes, such as incorrect settings or outdated versions, can cause major issues. Because of this, I became more attentive to details and more confident in troubleshooting problems step by step.
+
+Another important lesson I learned was about security. I accidentally uploaded a GitHub token, and it was blocked. This situation showed me how important it is to protect sensitive information when working with AI tools and development environments. It made me more aware of best practices when handling credentials.
+
+The biggest realization for me is how AI changes the role of developers. Instead of working alone, I can now collaborate with AI as a partner. AI can help read files, suggest solutions, and automate tasks, making development faster and more efficient. I also learned that AI works best when given clear instructions. When I explain the problem clearly, the results are better and more accurate.
+
+Overall, this experience changed my mindset. I am no longer just coding. I am learning how to use AI to build smarter systems. Even though there were challenges, they helped me grow and improve my skills. This setup is just the beginning, and I look forward to creating more AI-powered projects in the future.
+
+is this correct grammar? List my GitHub repositories in my account named ai-agent-dev-setup-PearlshalineGumiran
